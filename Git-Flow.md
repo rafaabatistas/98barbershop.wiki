@@ -1,5 +1,3 @@
-# Git Flow
-
 ### Instalação
 ```
 sudo apt install git-flow
