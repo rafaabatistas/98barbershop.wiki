@@ -13,7 +13,7 @@ git flow feature start MYFEATURE
 git flow feature publish MYFEATURE
 ```
 
-### Obtendo uma funcionalidade publicada
+### Obtendo uma branch na sua máquina
 ```
 git flow feature pull MYFEATURE
 ```
